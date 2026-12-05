@@ -2,8 +2,8 @@
 import { useState, useRef } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
-import VectorWordmark from "../component/vector-wordmark";
-import TextRing from "../component/text-ring";
+import VectorWordmark from "../pages/vector-wordmark";
+import TextRing from "../pages/text-ring";
 function Contact() {
   const container = useRef();
   const [formData, setFormData] = useState({ name: "", email: "", message: "" });
