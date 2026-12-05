@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from 'react';
 import gsap from 'gsap';
 
 // const API_URL = 'anishakhan-sbackendofportfolio.vercel.app';
-const API_URL = 'https://vercel.app';
+const API_URL = 'https://anishakhan-sbackendofportfolio.vercel.app/api/auth';
 
 function AuthModal({ isOpen, initialMode, onClose, onLoginSuccess }) {
   const [mode, setMode] = useState(initialMode || 'login');
